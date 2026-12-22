@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #F3EFE8;
+    color: #0A0A0A;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    background-color: #F3EFE8;
+    color: #0A0A0A;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #E84A10;
+    color: #FBFAF9;
+  }
+
+  :focus-visible {
+    outline: 2px solid #E84A10;
+    outline-offset: 3px;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .film-grain {
+    background-image: radial-gradient(rgba(10, 10, 10, 0.055) 1px, transparent 0);
+    background-size: 22px 22px;
+  }
+}
